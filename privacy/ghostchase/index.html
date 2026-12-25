@@ -8,10 +8,10 @@
 <h3>1. 개요</h3>
 <p>RealTunaLove(이하 &quot;개발사&quot;)가 만든 「귀신 달리기」(이하 &quot;본 앱&quot;)은 사용자의 개인정보를 소중하게 생각합니다. 본 앱은 <b>자체 서버가 없으며, 사용자 계정이나 로그인 절차가 없습니다.</b> 달리기 거리·시간·페이스 측정과 귀신 추격 게임은 모두 기기 안에서 오프라인으로 처리됩니다.</p>
 <h3>2. 개발사가 직접 수집하는 개인정보</h3>
-<p><b>없습니다.</b> 본 앱은 이름, 이메일, 전화번호 등 어떠한 개인정보도 직접 수집하지 않습니다. 달리는 동안 쓰는 위치와 걸음 정보는 기기 안에서 거리·속도를 계산하는 데만 쓰이고 <b>외부로 전송되지 않으며, 달린 길(경로)은 저장하지 않습니다.</b></p>
+<p><b>없습니다.</b> 본 앱은 이름, 이메일, 전화번호 등 어떠한 개인정보도 직접 수집하지 않습니다. 달리는 동안 쓰는 위치와 걸음 정보는 기기 안에서 거리·속도를 계산하는 데만 쓰이고 <b>외부로 전송되지 않습니다.</b> 달린 길(경로)은 결과 화면에 그려 보여 주려고 기기 안에만 저장합니다.</p>
 <h3>3. 기기 내부에만 저장되는 정보</h3>
 <p>다음 정보는 기기 내부(앱 전용 파일 · Android SharedPreferences)에만 저장되며, <b>외부로 전송되지 않습니다.</b></p>
-<ul><li>달리기 기록: 날짜, 코스, 거리, 시간, 페이스, 만난 귀신(경로·좌표는 저장하지 않음)</li><li>앱 환경설정: 소리·진동·단위(km/마일)·알림 켜기</li><li>광고 노출 빈도 제어값, 인앱 리뷰 요청 표시 여부 등 앱 내부 카운터</li></ul>
+<ul><li>달리기 기록: 날짜, 코스, 거리, 시간, 페이스, 만난 귀신, 실외 달리기의 경로 좌표(결과 화면 지도 그림용 · 기기 안에만)</li><li>앱 환경설정: 소리·진동·단위(km/마일)·알림 켜기</li><li>광고 노출 빈도 제어값, 인앱 리뷰 요청 표시 여부 등 앱 내부 카운터</li></ul>
 <p>달리기 기록은 Google 기기 백업에도 포함하지 않습니다(설정만 백업). 위 정보에는 개인을 식별할 수 있는 내용이 포함되지 않습니다. 앱을 삭제하면 위 정보도 함께 삭제됩니다. 공유 카드 그림에는 거리·시간만 들어가고 달린 길은 들어가지 않습니다.</p>
 <h3>4. 제3자 서비스(광고)</h3>
 <p>본 앱은 광고 게재를 위해 <b>Google AdMob</b>을 사용합니다. AdMob은 광고 제공 및 측정을 위해 <b>광고 식별자(Advertising ID), 기기 정보, 대략적인 위치 정보 등</b>을 수집할 수 있습니다. 이는 Google의 정책에 따라 처리되며, 개발사는 해당 정보에 접근하지 않습니다. 본 앱이 달리기 중에 얻는 GPS 위치는 광고에 넘기지 않습니다.</p>
@@ -20,7 +20,7 @@
 <p>또한 앱 평가 요청 표시에 <b>Google Play 인앱 리뷰</b>를 사용합니다. 이는 Google이 제공하는 표준 리뷰 화면으로, 개발사가 별도로 수집하는 정보는 없습니다.</p>
 <h3>5. 권한</h3>
 <p>본 앱이 사용하는 권한은 다음과 같습니다.</p>
-<ul><li><b>인터넷(INTERNET) / 네트워크 상태(ACCESS_NETWORK_STATE)</b>: 광고 로딩 목적에만 씁니다.</li><li><b>정확한 위치(ACCESS_FINE_LOCATION) / 대략적인 위치(ACCESS_COARSE_LOCATION)</b>: 달리는 동안 GPS 로 거리·속도를 재는 데만 씁니다. 기기 밖으로 보내지 않고 경로를 저장하지 않습니다. 백그라운드 위치 권한은 요청하지 않습니다.</li><li><b>신체 활동(ACTIVITY_RECOGNITION)</b>: 걸음을 감지해 멈춤·달림을 판단하는 데 씁니다.</li><li><b>포그라운드 서비스(FOREGROUND_SERVICE · FOREGROUND_SERVICE_LOCATION · FOREGROUND_SERVICE_HEALTH) / 절전 해제(WAKE_LOCK)</b>: 화면을 꺼도 달리기 측정이 이어지도록 씁니다. 달리는 동안 알림이 표시됩니다.</li><li><b>알림(POST_NOTIFICATIONS) / 부팅 완료 수신(RECEIVE_BOOT_COMPLETED)</b>: 달리기 중 알림과, 사용자가 켠 경우에만 보내는 주간 알림(재부팅 후 예약 복구)에 씁니다.</li><li><b>진동(VIBRATE)</b>: 귀신이 가까워질 때 진동으로 알립니다.</li></ul>
+<ul><li><b>인터넷(INTERNET) / 네트워크 상태(ACCESS_NETWORK_STATE)</b>: 광고 로딩 목적에만 씁니다.</li><li><b>정확한 위치(ACCESS_FINE_LOCATION) / 대략적인 위치(ACCESS_COARSE_LOCATION)</b>: 달리는 동안 GPS 로 거리·속도를 재는 데만 씁니다. 기기 밖으로 보내지 않으며, 경로는 결과 화면에 그리려고 기기 안에만 저장합니다. 백그라운드 위치 권한은 요청하지 않습니다.</li><li><b>신체 활동(ACTIVITY_RECOGNITION)</b>: 걸음을 감지해 멈춤·달림을 판단하는 데 씁니다.</li><li><b>포그라운드 서비스(FOREGROUND_SERVICE · FOREGROUND_SERVICE_LOCATION · FOREGROUND_SERVICE_HEALTH) / 절전 해제(WAKE_LOCK)</b>: 화면을 꺼도 달리기 측정이 이어지도록 씁니다. 달리는 동안 알림이 표시됩니다.</li><li><b>알림(POST_NOTIFICATIONS) / 부팅 완료 수신(RECEIVE_BOOT_COMPLETED)</b>: 달리기 중 알림과, 사용자가 켠 경우에만 보내는 주간 알림(재부팅 후 예약 복구)에 씁니다.</li><li><b>진동(VIBRATE)</b>: 귀신이 가까워질 때 진동으로 알립니다.</li></ul>
 <p>본 앱은 카메라, 연락처, 마이크, 저장소, 주소록 권한을 요청하지 않습니다.</p>
 <h3>6. 데이터 보관 및 삭제</h3>
 <p>개발사가 보관하는 데이터는 없습니다. 기기 내부 저장 정보는 앱 안의 기록 지우기, 앱 삭제, 기기 설정에서 앱 데이터 지우기로 즉시 삭제됩니다.</p>
@@ -41,10 +41,10 @@
 <h3>1. Overview</h3>
 <p>&quot;Ghost Run&quot; (the &quot;App&quot;), developed by RealTunaLove (the &quot;Developer&quot;), values your privacy. The App has <b>no backend server, no user accounts, and no login.</b> Run tracking (distance, time, pace) and the ghost chase game are all processed on your device, offline.</p>
 <h3>2. Personal Data Collected by the Developer</h3>
-<p><b>None.</b> The App does not collect personal data such as your name, email or phone number. Location and step data used during a run are only used on your device to calculate distance and speed, are <b>never transmitted, and your route is not stored.</b></p>
+<p><b>None.</b> The App does not collect personal data such as your name, email or phone number. Location and step data used during a run are only used on your device to calculate distance and speed, are <b>never transmitted.</b> Your route is stored only on your device so the result screen can draw it.</p>
 <h3>3. Information Stored Only on Your Device</h3>
 <p>The following is stored only on your device (app-private files and Android SharedPreferences) and is <b>never transmitted externally:</b></p>
-<ul><li>Run records: date, course, distance, time, pace, ghosts met (no route or coordinates)</li><li>App preferences: sound, vibration, units (km/miles), notification switch</li><li>Internal counters such as ad frequency capping and whether the in-app review prompt has been shown</li></ul>
+<ul><li>Run records: date, course, distance, time, pace, ghosts met, and route coordinates for outdoor runs (to draw the result map, on device only)</li><li>App preferences: sound, vibration, units (km/miles), notification switch</li><li>Internal counters such as ad frequency capping and whether the in-app review prompt has been shown</li></ul>
 <p>Run records are excluded from Google device backup (only preferences are backed up). None of the above identifies you personally. All of it is removed when you uninstall the App. Share cards show only distance and time, never your route.</p>
 <h3>4. Third-Party Service (Advertising)</h3>
 <p>The App uses <b>Google AdMob</b> to serve ads. AdMob may collect an <b>Advertising ID, device information, and approximate location</b> to provide and measure ads. This is handled under Google&#x27;s policies, and the Developer does not access this information. GPS location obtained during runs is never passed to ads.</p>
@@ -53,7 +53,7 @@
 <p>The App also uses <b>Google Play In-App Review</b> to display the rating prompt. This is Google&#x27;s standard review flow, and the Developer collects no additional information through it.</p>
 <h3>5. Permissions</h3>
 <p>The App uses the following permissions:</p>
-<ul><li><b>INTERNET / ACCESS_NETWORK_STATE</b>: solely to load ads.</li><li><b>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</b>: to measure distance and speed with GPS during a run only. Never sent off the device; the route is not stored. Background location is not requested.</li><li><b>ACTIVITY_RECOGNITION</b>: to detect steps and tell running from stopping.</li><li><b>FOREGROUND_SERVICE · FOREGROUND_SERVICE_LOCATION · FOREGROUND_SERVICE_HEALTH / WAKE_LOCK</b>: to keep tracking with the screen off. A notification is shown while you run.</li><li><b>POST_NOTIFICATIONS / RECEIVE_BOOT_COMPLETED</b>: for the running notification and an optional weekly reminder (rescheduled after reboot) only if you turn it on.</li><li><b>VIBRATE</b>: to vibrate when a ghost gets close.</li></ul>
+<ul><li><b>INTERNET / ACCESS_NETWORK_STATE</b>: solely to load ads.</li><li><b>ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION</b>: to measure distance and speed with GPS during a run only. Never sent off the device; the route is kept on the device only to draw the result screen. Background location is not requested.</li><li><b>ACTIVITY_RECOGNITION</b>: to detect steps and tell running from stopping.</li><li><b>FOREGROUND_SERVICE · FOREGROUND_SERVICE_LOCATION · FOREGROUND_SERVICE_HEALTH / WAKE_LOCK</b>: to keep tracking with the screen off. A notification is shown while you run.</li><li><b>POST_NOTIFICATIONS / RECEIVE_BOOT_COMPLETED</b>: for the running notification and an optional weekly reminder (rescheduled after reboot) only if you turn it on.</li><li><b>VIBRATE</b>: to vibrate when a ghost gets close.</li></ul>
 <p>The App does not request camera, contacts, microphone or storage permissions.</p>
 <h3>6. Data Retention &amp; Deletion</h3>
 <p>The Developer retains no data. On-device data is deleted immediately when you clear records in the App, uninstall the App, or clear its app data in device settings.</p>
