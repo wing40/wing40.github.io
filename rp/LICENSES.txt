@@ -1,0 +1,4 @@
+글꼴 — 전부 SIL Open Font License 1.1, 한글 2,350자로 줄여 실었다.
+- rp_pen: 나눔손글씨 펜(NAVER)  - rp_gaegu: Gaegu(JIKJI SOFT)  - rp_batang: Gowun Batang(Yanghee Ryu)  - rp_dodum: Pretendard(Kil Hyung-jin)
+QR 생성: QRCode for JavaScript, Copyright (c) 2009 Kazuhiko Arase, MIT license.
+스티커 그림: 롤링페이퍼 앱 자체 제작.

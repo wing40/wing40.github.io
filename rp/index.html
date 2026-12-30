@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>롤링페이퍼 쪽지 쓰기</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <section id="bad" class="hidden"><h1 id="badT"></h1><p class="sub" id="badS"></p></section>
+  <section id="write" class="hidden">
+    <h1 id="title"></h1>
+    <p class="sub" id="sub"></p>
+    <label for="from" id="lName"></label>
+    <input type="text" id="from" maxlength="12" autocomplete="off">
+    <div class="note" id="note"><textarea id="text" maxlength="200"></textarea><img class="st hidden" id="stImg" alt=""></div>
+    <div class="row"><button class="link" id="phr"></button><span class="count" id="count">0/200</span></div>
+    <label id="lPaper"></label><div class="dots" id="papers"></div>
+    <label id="lFont"></label><div class="fonts" id="fonts"></div>
+    <label id="lSticker"></label><div class="stickers" id="stickers"></div>
+    <button class="btn pri" id="done"></button>
+    <p class="foot"><span id="kind"></span><br><span id="priv"></span></p>
+  </section>
+  <section id="send" class="hidden">
+    <div class="warn" id="notSent"></div>
+    <button class="btn pri" id="copy"></button>
+    <button class="btn" id="share"></button>
+    <canvas class="qr" id="qr"></canvas>
+    <p class="cap" id="qrCap"></p>
+    <div class="box" id="linkBox"></div>
+    <button class="link" id="edit" style="display:block;margin:14px auto 0"></button>
+  </section>
+</div>
+<dialog id="phrases"></dialog>
+<div class="toast" id="toast"></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
